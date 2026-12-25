@@ -1,0 +1,9 @@
+source/
+* [Adjusted UI] v4.0.1/
+* [Default HUD] v4.0.1/
+* [Default UI] v4.0.1/
+__pycache__/
+*.pyc
+*.zip
+*.sarc
+*.szs
