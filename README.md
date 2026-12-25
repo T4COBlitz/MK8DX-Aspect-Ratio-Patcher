@@ -40,6 +40,7 @@ Place your dumped `exefs` and `romfs/UI` directories from **Mario Kart 8 Deluxe 
 
 ## Emulator & Console Setup
 - **Emulators (Ryujinx / Eden / Citron / Sudachi):** Place the generated mod folder in your Mario Kart 8 Deluxe mods directory and set the emulator's **Aspect Ratio** setting to **"Stretch to Window"**.
+- **Peanuts Native (Android):** Place the generated mod folder in your title's mod directory, trigger a recompile/rebuild, and set the display setting to **"Fill Screen"**.
 - **Nintendo Switch (Atmosphère):** Copy the generated `exefs` (and `romfs`) folders into `sdmc:/atmosphere/contents/0100152000022000/`.
 
 ## Credits
