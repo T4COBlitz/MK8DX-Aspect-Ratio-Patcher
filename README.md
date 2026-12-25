@@ -14,11 +14,12 @@ A Python CLI tool to generate custom aspect ratio patches (`exefs/4.0.1.pchtxt`)
 - `oead` (`pip install -r requirements.txt`)
 
 ## Folder Setup
-Place your dumped `romfs/UI` directory from **Mario Kart 8 Deluxe v4.0.1** inside a `source/` folder next to `mk8dx_aspect_patcher.py`:
+Place your dumped `exefs` and `romfs/UI` directories from **Mario Kart 8 Deluxe v4.0.1** inside a `source/` folder next to `mk8dx_aspect_patcher.py`:
 
     .
     ├── mk8dx_aspect_patcher.py
     └── source/
+        ├── exefs/
         └── romfs/
             └── UI/
                 ├── cmn/
