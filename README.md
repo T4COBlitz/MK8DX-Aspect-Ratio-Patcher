@@ -2,7 +2,7 @@
 
 A Python CLI tool to generate custom aspect ratio patches (`exefs/4.0.1.pchtxt`) and adjusted UI layouts (`romfs/UI`) for **Mario Kart 8 Deluxe v4.0.1** (`0100152000022000`).
 
-> **Pre-built Mod Packs:** Ready-to-use ZIP packages for common aspect ratios (`4:3`, `16:10`, `19.5:9`, `20:9`, `21:9`, `32:9`) are available on GameBanana.
+> **Pre-built Mod Packs:** Ready-to-use ZIP packages for common aspect ratios (`4:3`, `16:10`, `19.5:9`, `20:9`, `21:9`, `32:9`) are available on [GameBanana](https://gamebanana.com/mods/758996).
 
 ## Features
 - **Automatic ExeFS Patch Generation:** Calculates exact ARM64 `MOVZ`/`MOVK` instructions for any target aspect ratio or resolution (`4.0.1.pchtxt`).
