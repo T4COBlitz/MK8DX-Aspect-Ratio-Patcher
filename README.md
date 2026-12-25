@@ -15,8 +15,15 @@ A Python CLI tool to generate custom aspect ratio patches (`exefs/4.0.1.pchtxt`)
 
 ## Folder Setup
 Place your dumped `romfs/UI` directory from **Mario Kart 8 Deluxe v4.0.1** inside a `source/` folder next to `mk8dx_aspect_patcher.py`:
-- `mk8dx_aspect_patcher.py`
-- `source/romfs/UI/` (containing `cmn/`, `EUde/`, `EUen/`, etc.)
+    .
+    ├── mk8dx_aspect_patcher.py
+    └── source/
+        └── romfs/
+            └── UI/
+                ├── cmn/
+                ├── EUde/
+                ├── EUen/
+                └── ...
 
 ## Usage Examples
 - **Default (`19.5:9` -> `./19.5.9 [Adjusted UI] v4.0.1`):**
